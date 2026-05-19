@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "tests_run": 25,
+    "tests_passed": 25,
+    "success_rate": 100.0
+  },
+  "detailed_results": [
+    {
+      "test": "Health Check",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Admin Login",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Create Design",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Designs",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Design by ID",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Create Material",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Materials",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Designs for Order",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Create Order",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Orders",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Material Requirements",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Orders for Production",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Processes",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Create Production Batch",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Production Batches",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Materials for Inventory",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Issue Material",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Receive Material",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Inventory Transactions",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Orders for Dispatch",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Create Dispatch",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Dispatches",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Dashboard Stats",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Logout",
+      "success": true,
+      "details": ""
+    }
+  ]
+}

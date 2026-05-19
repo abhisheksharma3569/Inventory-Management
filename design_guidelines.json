@@ -1,0 +1,127 @@
+{
+  "theme": "LIGHT",
+  "archetype": "4 (Swiss & High-Contrast) - Industrial Textile Control Room",
+  "colors": {
+    "background": "#F9F9F8",
+    "surface": "#FFFFFF",
+    "border": "#E5E5E5",
+    "text_primary": "#0A0A0A",
+    "text_secondary": "#525252",
+    "primary": "#FF5900",
+    "primary_hover": "#E04E00",
+    "primary_active": "#B33E00",
+    "secondary": "#002FA7",
+    "success": "#16A34A",
+    "warning": "#EAB308",
+    "error": "#DC2626",
+    "kanban_lanes": {
+      "dye": "#E0F2FE",
+      "hand": "#FEF3C7",
+      "stitching": "#FCE7F3",
+      "merge": "#DCFCE7"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "headings": "'Cabinet Grotesk', sans-serif",
+      "body": "'IBM Plex Sans', sans-serif",
+      "mono": "'IBM Plex Mono', monospace"
+    },
+    "scale": {
+      "h1": "text-4xl tracking-tight font-black",
+      "h2": "text-2xl tracking-tight font-bold",
+      "h3": "text-xl font-semibold",
+      "h4": "text-sm tracking-[0.2em] uppercase font-bold text-neutral-500",
+      "body": "text-sm leading-relaxed",
+      "small": "text-xs text-neutral-500"
+    }
+  },
+  "spacing_and_layout": {
+    "global_padding": "p-6 md:p-12",
+    "card_padding": "p-4 md:p-6",
+    "gap_system": {
+      "tight": "gap-2",
+      "standard": "gap-4",
+      "loose": "gap-8",
+      "bento_wide": "gap-12"
+    },
+    "grid_modes": {
+      "dashboard_control_room": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4",
+      "kanban_board": "grid-cols-1 md:grid-cols-4 gap-0 border-t border-l border-neutral-200"
+    },
+    "border_radius": "rounded-none"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#FF5900] text-white rounded-none hover:bg-[#E04E00] transition-colors px-6 py-2 font-semibold",
+      "secondary": "border border-neutral-300 bg-transparent text-[#0A0A0A] rounded-none hover:bg-neutral-100 px-6 py-2",
+      "ghost": "text-neutral-600 hover:text-[#0A0A0A] hover:bg-neutral-100 rounded-none px-4 py-2"
+    },
+    "cards": {
+      "base": "bg-white border border-neutral-200 rounded-none shadow-sm hover:shadow-md transition-shadow",
+      "kanban_ticket": "bg-white border-b border-r border-neutral-200 p-4 cursor-pointer hover:bg-neutral-50 active:bg-neutral-100"
+    },
+    "inputs": {
+      "base": "rounded-none border-neutral-300 focus:ring-2 focus:ring-[#FF5900] focus:border-transparent bg-white shadow-none"
+    },
+    "tables": {
+      "base": "w-full text-sm text-left border-collapse",
+      "header": "bg-neutral-50 text-neutral-600 font-semibold border-b border-neutral-200 py-3 px-4",
+      "row": "border-b border-neutral-200 hover:bg-neutral-50 transition-colors",
+      "cell": "py-2 px-4 whitespace-nowrap"
+    },
+    "badges": {
+      "status": "px-2 py-0.5 text-xs font-mono font-bold uppercase rounded-none border"
+    }
+  },
+  "surfaces": {
+    "header": "bg-white/90 backdrop-blur-xl border-b border-neutral-200 sticky top-0 z-50",
+    "sidebar": "bg-[#F9F9F8] border-r border-neutral-200 min-h-screen",
+    "kanban_column_header": "bg-neutral-100 border-b border-neutral-200 py-3 px-4 sticky top-0 font-bold uppercase tracking-wider text-xs"
+  },
+  "media": {
+    "images": [
+      {
+        "category": "login_background",
+        "url": "https://images.unsplash.com/photo-1612891496263-f91b2fef2379?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxzZXdpbmclMjBtYWNoaW5lJTIwbmVlZGxlJTIwbWFjcm98ZW58MHx8fHwxNzc1MTYyMzE4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Macro shot of a sewing machine needle for the industrial textile vibe. Use with a dark or semi-transparent overlay."
+      },
+      {
+        "category": "garment_sketch_1",
+        "url": "https://images.unsplash.com/photo-1753164597585-6d42636ea099?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxnYXJtZW50JTIwZmFzaGlvbiUyMHNrZXRjaHxlbnwwfHx8fDE3NzUxNjIzMTN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Fashion sketches pinned on a grid board. Use as a placeholder in the Design Creation page."
+      },
+      {
+        "category": "garment_sketch_2",
+        "url": "https://images.pexels.com/photos/36730525/pexels-photo-36730525.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Fashion sketches and measuring tape. Alternative placeholder for designs."
+      },
+      {
+        "category": "texture_overlay",
+        "url": "https://images.unsplash.com/photo-1771042669042-0b00045df0e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwdGV4dGlsZSUyMGZhYnJpYyUyMHRleHR1cmV8ZW58MHx8fHwxNzc1MTYyMzE4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Subtle industrial texture to be used with very low opacity (5%) over solid backgrounds."
+      }
+    ]
+  },
+  "icons_library": "lucide-react",
+  "motion": {
+    "hover": "transition-all duration-200 ease-out",
+    "kanban_drag": "shadow-lg scale-[1.02] rotate-1 z-50",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-2 duration-300"
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the 'Industrial Textile Control Room' aesthetic. This is an ERP, so data density and structural clarity (1px borders, square corners) are paramount.",
+    "Do NOT use soft rounded corners (`rounded-lg`, `rounded-xl`). Stick to `rounded-none` or `rounded-sm` maximum.",
+    "Do NOT use generic blue gradients. The UI should look like physical paper (`#F9F9F8`) on top of industrial machinery. Use `#FF5900` purely for CTAs and critical alerts.",
+    "For the Kanban Production Screen, use a true edge-to-edge grid layout where columns are separated only by 1px borders, avoiding 'floating card' looks.",
+    "Typography requires 'Cabinet Grotesk' for Headings and 'IBM Plex Sans/Mono' for body/data. Inject them globally in index.css if using Google Fonts/Fontshare.",
+    "Every actionable item MUST have a robust hover state and a distinct focus ring.",
+    "Always apply data-testid to interactive and key informational elements (e.g. data-testid='submit-order-button').",
+    "Use Shadcn components but strip away any 'soft' default styles. Tables must be extremely dense (py-2 px-3) to fit large manufacturing datasets.",
+    "For data points like SKUs, Order Numbers, or Process IDs, ALWAYS wrap them in `font-mono text-xs tracking-wider`."
+  ],
+  "accessibility": {
+    "contrast_standards": "WCAG AA minimum for all text. The orange primary CTA on white requires white text (#FFFFFF) and must be tested for contrast.",
+    "focus_states": "ring-2 ring-offset-2 ring-[#FF5900]"
+  }
+}
