@@ -20,10 +20,8 @@ async def get_dashboard_stats(request: Request):
     total_designs = await db.designs.count_documents({})
     total_dispatches = await db.dispatches.count_documents({})
 
-    # Active production batches
     active_batches = await db.production_batches.count_documents({"status": "in_progress"})
 
-    # WIP summary
     processes = await db.processes.find({}, {"_id": 0}).sort("sequence_order", 1).to_list(100)
     wip_summary = []
     for proc in processes:
@@ -40,15 +38,13 @@ async def get_dashboard_stats(request: Request):
             "wip": total_in - total_out
         })
 
-    # Recent orders
     recent_orders = await db.orders.find({}, {"_id": 0}).sort("created_at", -1).limit(10).to_list(10)
 
-    # Recent transactions
-    recent_txns = await db.inventory_transactions.find({}, {"_id": 0}).sort("timestamp", -1).limit(10).to_list(10)
-    for txn in recent_txns:
-        material = await db.raw_materials.find_one({"id": txn.get("material_id")}, {"_id": 0, "name": 1})
-        if material:
-            txn["material_name"] = material.get("name", "")
+    recent_txns = []
+    try:
+        recent_txns = await db.inventory_transactions.find({}, {"_id": 0}).sort("timestamp", -1).limit(10).to_list(10)
+    except Exception:
+        pass
 
     return {
         "total_orders": total_orders,

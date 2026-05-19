@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 Seed sample data into MongoDB for testing
 Run with: python seed_data.py
@@ -16,18 +17,18 @@ from auth_utils import hash_password
 import uuid
 
 async def seed_data():
-    print("🌱 Starting data seed...\n")
-    
+    print("Starting data seed...\n")
+
     # Clear existing test data (optional - comment out to keep existing data)
     print("Clearing collections...")
     await db.designs.delete_many({})
     await db.raw_materials.delete_many({})
     await db.orders.delete_many({})
     await db.production.delete_many({})
-    print("✓ Collections cleared\n")
+    print("Collections cleared\n")
     
     # ==================== DESIGNS ====================
-    print("📐 Seeding designs...")
+    print("[DESIGNS] Seeding designs...")
     designs = [
         {
             "design_no": "DSN-001",
@@ -81,10 +82,10 @@ async def seed_data():
         }
     ]
     result = await db.designs.insert_many(designs)
-    print(f"✓ Created {len(result.inserted_ids)} designs\n")
-    
+    print(f"[DESIGNS] Created {len(result.inserted_ids)} designs\n")
+
     # ==================== RAW MATERIALS ====================
-    print("📦 Seeding raw materials...")
+    print("[MATERIALS] Seeding raw materials...")
     materials = [
         {
             "id": str(uuid.uuid4()),
@@ -208,10 +209,10 @@ async def seed_data():
         }
     ]
     result = await db.raw_materials.insert_many(materials)
-    print(f"✓ Created {len(result.inserted_ids)} materials\n")
-    
+    print(f"[MATERIALS] Created {len(result.inserted_ids)} materials\n")
+
     # ==================== ORDERS ====================
-    print("📋 Seeding orders...")
+    print("[ORDERS] Seeding orders...")
     orders = [
         {
             "id": str(uuid.uuid4()),
@@ -280,10 +281,10 @@ async def seed_data():
         }
     ]
     result = await db.orders.insert_many(orders)
-    print(f"✓ Created {len(result.inserted_ids)} orders\n")
+    print(f"[ORDERS] Created {len(result.inserted_ids)} orders\n")
     
     # ==================== PRODUCTION ====================
-    print("🏭 Seeding production data...")
+    print("[PRODUCTION] Seeding production data...")
     production = [
         {
             "order_no": "ORD-001",
@@ -332,10 +333,10 @@ async def seed_data():
         }
     ]
     result = await db.production.insert_many(production)
-    print(f"✓ Created {len(result.inserted_ids)} production records\n")
-    
+    print(f"[PRODUCTION] Created {len(result.inserted_ids)} production records\n")
+
     # ==================== PROCESSES/AVERAGES ====================
-    print("⏱️ Seeding production processes...")
+    print("[PROCESSES] Seeding production processes...")
     processes = [
         {
             "id": "proc-dye",
@@ -374,10 +375,10 @@ async def seed_data():
         }
     ]
     result = await db.processes.insert_many(processes)
-    print(f"✓ Created {len(result.inserted_ids)} processes\n")
-    
+    print(f"[PROCESSES] Created {len(result.inserted_ids)} processes\n")
+
     # ==================== PRODUCTION BATCHES ====================
-    print("🏭 Seeding production batches...")
+    print("[BATCHES] Seeding production batches...")
     batches = [
         {
             "order_no": "ORD-001",
@@ -397,10 +398,10 @@ async def seed_data():
         }
     ]
     result = await db.production_batches.insert_many(batches)
-    print(f"✓ Created {len(result.inserted_ids)} batches\n")
-    
+    print(f"[BATCHES] Created {len(result.inserted_ids)} batches\n")
+
     # ==================== DISPATCHES ====================
-    print("📦 Seeding dispatches...")
+    print("[DISPATCHES] Seeding dispatches...")
     dispatches = [
         {
             "order_no": "ORD-004",
@@ -411,10 +412,10 @@ async def seed_data():
         }
     ]
     result = await db.dispatches.insert_many(dispatches)
-    print(f"✓ Created {len(result.inserted_ids)} dispatches\n")
-    
-    print("✅ Data seeding completed successfully!\n")
-    print("📊 Summary:")
+    print(f"[DISPATCHES] Created {len(result.inserted_ids)} dispatches\n")
+
+    print("[SUCCESS] Data seeding completed successfully!\n")
+    print("[SUMMARY]:")
     print(f"  - Designs: {len(designs)}")
     print(f"  - Materials: {len(materials)}")
     print(f"  - Orders: {len(orders)}")
