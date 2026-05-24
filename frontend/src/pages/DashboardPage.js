@@ -106,8 +106,12 @@ export default function DashboardPage() {
           </div>
           <div className="divide-y divide-neutral-200">
             {stats.wip_summary.map((w) => (
-              <div key={w.process_id} className="px-5 py-3 flex items-center justify-between">
-                <span className="text-sm font-medium">{w.process}</span>
+              <div
+                key={w.process_id}
+                className="px-5 py-3 flex items-center justify-between cursor-pointer hover:bg-neutral-50 transition-colors group"
+                onClick={() => navigate("/production")}
+              >
+                <span className="text-sm font-medium group-hover:text-[#FF5900]">{w.process}</span>
                 <div className="flex items-center gap-4 text-xs">
                   <span className="text-neutral-500">In: <span className="font-mono font-bold text-neutral-800">{w.total_in}</span></span>
                   <span className="text-neutral-500">Out: <span className="font-mono font-bold text-neutral-800">{w.total_out}</span></span>
@@ -148,7 +152,11 @@ export default function DashboardPage() {
               </thead>
               <tbody>
                 {stats.recent_orders.map((o) => (
-                  <tr key={o.id}>
+                  <tr
+                    key={o.id}
+                    className="cursor-pointer hover:bg-neutral-50 transition-colors"
+                    onClick={() => navigate("/orders")}
+                  >
                     <td className="font-mono text-xs font-bold">{o.order_no}</td>
                     <td className="font-mono text-xs">{o.design_no || "—"}</td>
                     <td className="font-mono text-xs">{o.total_qty}</td>

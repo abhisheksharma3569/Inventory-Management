@@ -63,22 +63,23 @@ Because apparently spreadsheets alone were not enough suffering for manufacturin
 
 # 🖼️ Screenshots
 
+## DashBoard Module
+![Designs Module](screenshots/dashboard.png)
+
+
 ## Designs Module
 
-![Designs Module](https://raw.githubusercontent.com/abhisheksharma3569/Inventory-Management/main/screenshots/designs.png)
-
+![Designs Module](screenshots/design.png)
 ---
 
 ## Raw Materials Module
 
-![Raw Materials](https://raw.githubusercontent.com/abhisheksharma3569/Inventory-Management/main/screenshots/raw-materials.png)
-
+![Raw Materials](screenshots/rawmaterial.png)
 ---
 
 ## Inventory Module
 
-![Inventory](https://raw.githubusercontent.com/abhisheksharma3569/Inventory-Management/main/screenshots/inventory.png)
-
+![Inventory](screenshots/inventory.png)
 ---
 
 # 🛠️ Tech Stack
